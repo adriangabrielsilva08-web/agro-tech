@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AgroTech Adrian</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+    color:#333;
+}
+
+header{
+    background:#2e7d32;
+    color:white;
+    text-align:center;
+    padding:40px;
+}
+
+nav{
+    background:#1b5e20;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+}
+
+section{
+    padding:40px;
+}
+
+.sobre{
+    text-align:center;
+}
+
+.cards{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+}
+
+.card{
+    background:white;
+    width:300px;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+.card h3{
+    color:#2e7d32;
+    margin-bottom:10px;
+}
+
+.botao{
+    text-align:center;
+    margin-top:20px;
+}
+
+button{
+    background:#2e7d32;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#1b5e20;
+}
+
+#mensagem{
+    margin-top:15px;
+    font-weight:bold;
+    color:#2e7d32;
+}
+
+footer{
+    background:#2e7d32;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🌱 AgroTech Adrian</h1>
+    <p>Inovação e Sustentabilidade na Agronomia</p>
+</header>
+
+<nav>
+    <a href="#sobre">Sobre</a>
+    <a href="#servicos">Serviços</a>
+    <a href="#contato">Contato</a>
+</nav>
+
+<section id="sobre" class="sobre">
+    <h2>Sobre a Agronomia</h2>
+    <br>
+    <p>
+        A agronomia é a ciência responsável pelo desenvolvimento de técnicas
+        que aumentam a produtividade agrícola, preservando o meio ambiente
+        e promovendo a sustentabilidade no campo.
+    </p>
+</section>
+
+<section id="servicos">
+    <h2 style="text-align:center;">Nossos Serviços</h2>
+    <br>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>🌾 Manejo de Culturas</h3>
+            <p>
+                Planejamento e acompanhamento da produção agrícola para obter
+                melhores resultados.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🧪 Análise de Solo</h3>
+            <p>
+                Avaliação da fertilidade do solo para melhorar a produtividade
+                das lavouras.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🌎 Sustentabilidade</h3>
+            <p>
+                Aplicação de práticas agrícolas sustentáveis para preservar os
+                recursos naturais.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section id="contato">
+    <h2 style="text-align:center;">Saiba Mais</h2>
+
+    <div class="botao">
+        <button onclick="mostrarMensagem()">
+            Clique Aqui
+        </button>
+
+        <p id="mensagem"></p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 AgroTech Adrian - Projeto de Agronomia</p>
+</footer>
+
+<script>
+function mostrarMensagem(){
+    document.getElementById("mensagem").innerHTML =
+    "A agronomia é essencial para produzir alimentos com qualidade e sustentabilidade para o futuro!";
+}
+</script>
+
+</body>
+</html>
